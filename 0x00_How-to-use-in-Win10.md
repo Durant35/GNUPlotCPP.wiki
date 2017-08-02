@@ -2,8 +2,8 @@
     + 选择从ftp中下载
     + 应当选择MINGW构建安装包
     + 这里选择了64位，直接解压到指定安装目录即可，无需安装。
-+ 需要为GNUPlotCPP配置gnuplot环境
-```cpp Code/GNUPlotter.cpp
++ 需要为GNUPlotCPP配置gnuplot环境：`Code/GNUPlotter.cpp`
+```cpp 
 GNUPlotter::GNUPlotter()
 {
   setDataPrecision(8);
@@ -25,3 +25,5 @@ GNUPlotter::GNUPlotter()
   addDefaultCommands();
 }
 ```
+> + `gnuplotPath`：配置成本地`gnuplot.exe`程序解压路径
+> + `dataPath`、`commandPath`则用于存放`gnuplot`命令历史操作与数据，可以在对应workspace下创建临时文件
